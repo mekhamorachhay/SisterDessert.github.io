@@ -1,0 +1,172 @@
+body{
+    background-color: pink;
+}
+nav ul {
+  list-style: none;
+  text-align: center;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+nav ul li a.active,
+nav ul li a:hover {
+  text-decoration: underline;
+}
+h1{
+    border: 1px solid white;
+}
+li img{
+    height: 30px;
+    width: 30px;
+}
+h2{
+    text-align: center;
+    font-size: 70px;
+    color: white;
+}
+h3{
+  text-align: center;
+  font-size: 50px;
+  color: #fff;
+}
+h6{
+  text-align: center;
+  font-size: 20px;
+  color: #fff;
+}
+img{
+  width: 250px;
+  height: 200px;
+  border-radius: 10px;
+}
+.cake{
+  display: grid;
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  overflow-y: auto;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.cakes{
+  background-color: #fff;
+  border-radius: 15px;
+  width: 250px;
+  height: 350px;
+  padding: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.cakes:hover{
+  transform: translateY(-10px);
+}
+.cakes h4{
+  margin: 10px 0 5px;
+  color: deeppink;
+}
+.cakes p{
+  font-size: 0.95em;
+  color: #555;
+}
+.cakes h5{
+  font-size: 1em;
+  color:deeppink;
+}
+.u{
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  gap: 4px;
+}
+.u ul li{
+  list-style:none;
+}
+.i{
+  align-self: center;
+  border:solid #fff;
+  height: 300px;
+  width: 700px;
+  border-radius: 15px;
+}
+
+.container{
+    margin-left: 430px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 400px;
+    text-align: center;
+    font-weight: 100;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+}
+input{ 
+    width: 75%;
+    padding: 10px;
+    border: 1px solid deeppink;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+button{
+    width: 80%;
+    background-color: deeppink;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+
+}
+.container h1{
+  color: deeppink;
+}
+.pin{
+  display: grid;
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  overflow-y: auto;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.pink{
+  background-color: pink;
+  border-radius: 15px;
+  width: 250px;
+  height: 350px;
+  padding: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.pink:hover{
+  transform: translateY(-10px);
+}
+.pink h4{
+  margin: 10px 0 5px;
+  color: deeppink;
+}
+.pink p{
+  font-size: 0.95em;
+  color: #555;
+}
+.pink h5{
+  font-size: 1em;
+  color:deeppink;
+}
+.ji li{
+  list-style: none;
+  color: rgb(255, 255, 255);
+}
